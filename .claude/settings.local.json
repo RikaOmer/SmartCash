@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(git init:*)",
+      "Bash(node:*)",
+      "Bash(python:*)",
+      "Bash(python -c:*)",
+      "Bash(python3:*)",
+      "Bash(pip install:*)",
+      "Bash(/dev/null << 'EOF'\n# This is just to summarize - final report below\nEOF)",
+      "Bash(pnpm prisma migrate dev:*)",
+      "Bash(npm run prisma:migrate:*)",
+      "Bash(npm install)",
+      "Bash(npx prisma migrate dev:*)",
+      "Bash(docker-compose up:*)",
+      "Bash(docker-compose down:*)",
+      "Bash(docker rm:*)",
+      "Bash(docker-compose ps:*)",
+      "Bash(docker-compose build:*)",
+      "Bash(docker exec:*)",
+      "Bash(docker rmi:*)",
+      "Bash(docker run:*)",
+      "Bash(timeout 10 npm run dev:*)",
+      "Bash(npm run dev:*)",
+      "Bash(.gitignore << 'EOF'\n# Dependencies\nnode_modules/\n.pnp\n.pnp.js\n\n# Testing\ncoverage/\n.nyc_output/\n\n# Production\ndist/\nbuild/\n\n# Environment variables\n.env\n.env.local\n.env.development.local\n.env.test.local\n.env.production.local\n\n# Logs\nlogs/\n*.log\nnpm-debug.log*\nyarn-debug.log*\nyarn-error.log*\nlerna-debug.log*\n.pnpm-debug.log*\n\n# Editor directories and files\n.vscode/*\n!.vscode/extensions.json\n.idea/\n.DS_Store\n*.suo\n*.ntvs*\n*.njsproj\n*.sln\n*.sw?\n\n# OS\nThumbs.db\n.DS_Store\n\n# Uploads\nuploads/\n\n# Database\n*.db\n*.sqlite\n\n# Prisma\npackages/backend/prisma/migrations/*\n!packages/backend/prisma/migrations/.gitkeep\n\n# Misc\n.cache/\n.temp/\ntmp/\n\n# Docker volumes\npostgres_data/\nbackend_uploads/\nEOF)",
+      "Bash(git add:*)"
+    ]
+  }
+}
