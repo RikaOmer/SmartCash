@@ -1,15 +1,26 @@
 # SmartCash - Financial Analysis Application
 
-A full-stack financial analysis application to help users understand their finances by analyzing Excel files from banks containing credit card transactions and loan data.
+[![Phase 2 Complete](https://img.shields.io/badge/Phase%202-Complete-success)](https://github.com/RikaOmer/SmartCash)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-## Features (Planned)
+A full-stack financial analysis application for Israeli users to track multiple bank accounts and credit cards, with Hebrew support and multi-currency handling.
 
-- 📊 **Transaction Management** - Upload and manage bank transactions from Excel files
-- 📈 **Analytics Dashboard** - Visual spending breakdowns and trend analysis
+## Features
+
+- ✅ **Multi-Account Support** - Track multiple credit cards and bank accounts separately
+- ✅ **Hebrew Excel Upload** - Upload Hebrew bank files with automatic format detection
+- ✅ **Multi-Currency** - USD, EUR → ILS conversion with exchange rate preservation
+- ✅ **Auto-Categorization** - 15 default Hebrew categories with Israeli merchant patterns
+- ✅ **Advanced Filtering** - Filter by account, category, date range, search
+- ✅ **Transaction Management** - Full CRUD operations with pagination
+- ✅ **Dashboard Analytics** - Multi-account overview with spending breakdowns
+- 🔐 **Secure Authentication** - JWT-based user authentication
+- 📱 **Responsive Design** - Modern UI with Tailwind CSS
+
+### Planned Features
+- 📈 **Advanced Analytics** - Trend analysis and detailed visualizations
 - 💰 **Budget Tracking** - Create budgets and compare actual vs planned spending
 - 🏦 **Loan Management** - Track loans with amortization schedules
-- 🔐 **Secure Authentication** - JWT-based user authentication
-- 📱 **Responsive Design** - Modern UI with Tailwind CSS and shadcn/ui
 
 ## Tech Stack
 
@@ -193,11 +204,15 @@ pnpm dev
 - [x] JWT authentication system
 - [x] Basic layout and routing
 
-🚧 **Phase 2 - Excel Upload & Transactions (TODO)**
-- [ ] Excel file upload API
-- [ ] Transaction CRUD operations
-- [ ] Category management
-- [ ] Auto-categorization
+✅ **Phase 2 - Excel Upload & Transactions (COMPLETED)**
+- [x] Multi-account support (credit cards, bank accounts, savings)
+- [x] Excel file upload API with Hebrew support
+- [x] Transaction CRUD operations
+- [x] Category management (15 default Hebrew categories)
+- [x] Auto-categorization with pattern matching
+- [x] Multi-currency support (USD, EUR → ILS)
+- [x] Advanced filtering and pagination
+- [x] Bulk processing (500 transactions per batch)
 
 📋 **Phase 3 - Dashboard & Analytics (TODO)**
 - [ ] Spending breakdown charts
